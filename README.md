@@ -1,4 +1,4 @@
-# Hexo 在线文章编辑器
+# Netlify 上的 Hexo 在线文章编辑器
 
 在浏览器里直接读写 Hexo 博客仓库的 `source/_posts` 与 `source/images`：草稿存成 Git 分支，发布时合并到 `main`，由 Netlify 自动构建上线。
 
